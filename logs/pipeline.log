@@ -2859,3 +2859,140 @@ Train shape:
 2026-12-28 06:13:26.049 +00:00 | INFO     | __main__:main:69 - Data splitting completed.
 2026-12-28 06:13:26.049 +00:00 | INFO     | __main__:main:72 - Saving features to CSV files...
 2026-12-28 06:13:26.343 +00:00 | INFO     | __main__:main:76 - Features saved successfully.
+2026-12-29 06:55:31.505 +00:00 | INFO     | __main__:main:29 - Starting feature pipeline...
+2026-12-29 06:55:31.507 +00:00 | INFO     | __main__:main:33 - Data downloading from API...
+2026-12-29 06:55:41.531 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:55:56.554 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:56:11.572 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:56:26.596 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:56:41.618 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:56:56.641 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:57:11.665 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:57:26.683 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:57:41.707 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:57:56.731 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:58:11.756 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:58:26.780 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:58:41.804 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:58:56.828 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:59:11.843 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:59:26.867 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:59:41.891 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 06:59:56.915 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:00:11.939 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:00:26.962 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:00:41.987 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:00:57.014 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:01:12.043 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:01:27.062 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:01:42.086 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:01:57.110 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:02:12.134 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:02:27.159 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:02:42.180 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:02:57.195 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:03:12.218 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:03:27.242 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:03:42.266 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:03:57.284 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:04:12.308 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:04:27.333 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:04:42.356 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:04:57.380 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:05:12.395 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:05:27.411 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:05:42.436 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:05:57.460 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:06:12.484 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:06:27.508 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:06:42.530 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:06:57.554 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:07:12.578 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:07:27.602 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:07:42.626 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:07:57.651 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:08:12.675 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:08:27.698 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:08:42.723 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:08:57.747 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:09:12.772 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:09:27.796 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:09:42.820 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:09:57.876 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:10:12.900 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:10:27.924 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:10:42.952 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:10:57.976 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:11:13.000 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:11:28.024 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:11:43.048 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:11:58.072 +00:00 | INFO     | src.data_fetcher:fetch_data:93 - ⚠ Timeout error! Skipping this batch.
+2026-12-29 07:12:03.078 +00:00 | INFO     | src.data_fetcher:fetch_data:114 - ⚠ No data Was collected!!
+2026-12-29 07:12:03.078 +00:00 | INFO     | __main__:main:35 - Data download completed...
+2026-12-29 07:12:03.078 +00:00 | INFO     | __main__:main:37 - Data Loading & Cleaning...
+2026-12-29 07:12:03.166 +00:00 | INFO     | src.data_cleaner:clean_data:84 - 
+Data Quality Report:  
+Total rows: 43376
+Total columns: 10
+2026-12-29 07:12:03.167 +00:00 | INFO     | src.data_cleaner:clean_data:85 - 
+Missing values after cleaning:  
+timestamp    0
+aqi          0
+no           0
+pm2_5        0
+pm10         0
+co           0
+no2          0
+so2          0
+o3           0
+nh3          0
+dtype: int64
+2026-12-29 07:12:03.168 +00:00 | INFO     | src.data_cleaner:clean_data:86 - 
+Data types: 
+timestamp    datetime64[ns]
+aqi                 float64
+no                  float64
+pm2_5               float64
+pm10                float64
+co                  float64
+no2                 float64
+so2                 float64
+o3                  float64
+nh3                 float64
+dtype: object
+2026-12-29 07:12:03.168 +00:00 | INFO     | __main__:main:41 - Data Loading & Cleaning Completed.
+2026-12-29 07:12:03.168 +00:00 | INFO     | __main__:main:43 - Feature Engineering...
+2026-12-29 07:12:03.246 +00:00 | INFO     | __main__:main:46 - Feature Engineering Completed.
+2026-12-29 07:12:03.246 +00:00 | INFO     | __main__:main:48 - Feature Selection...
+2026-12-29 07:12:03.246 +00:00 | INFO     | __main__:main:50 - Performing correlation analysis...
+2026-12-29 07:12:03.277 +00:00 | INFO     | __main__:main:53 - 
+Dropped highly correlated features: 
+['pm2_5', 'pm10', 'nh3', 'aqi_above_3_count_24h']
+2026-12-29 07:12:03.277 +00:00 | INFO     | __main__:main:54 - Correlation analysis completed.
+2026-12-29 07:12:03.277 +00:00 | INFO     | __main__:main:58 - Feature importance analysis...
+2026-12-29 07:12:06.660 +00:00 | INFO     | __main__:main:61 - Top feature importances: 
+co                      0.187359
+aqi_rolling_mean_24h    0.161188
+so2                     0.124951
+no2                     0.113721
+aqi_rolling_max_24h     0.080574
+pm2_5_pm10_ratio        0.074666
+o3                      0.074041
+aqi_trend               0.041177
+hour                    0.033847
+season                  0.029417
+month                   0.025421
+no                      0.021121
+day                     0.019820
+weekday                 0.012696
+dtype: float64
+2026-12-29 07:12:06.660 +00:00 | INFO     | __main__:main:62 - Feature importance analysis completed.
+2026-12-29 07:12:06.661 +00:00 | INFO     | __main__:main:65 - Splitting data into train, validation, and test sets...
+2026-12-29 07:12:06.664 +00:00 | INFO     | __main__:main:68 - 
+Train shape: 
+(30363, 20)
+ Val shape: (6506, 20)
+ Test shape: (6507, 20)
+2026-12-29 07:12:06.664 +00:00 | INFO     | __main__:main:69 - Data splitting completed.
+2026-12-29 07:12:06.664 +00:00 | INFO     | __main__:main:72 - Saving features to CSV files...
+2026-12-29 07:12:06.978 +00:00 | INFO     | __main__:main:76 - Features saved successfully.

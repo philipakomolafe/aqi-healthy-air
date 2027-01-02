@@ -3407,3 +3407,140 @@ Train shape:
 2027-01-01 06:35:28.328 +00:00 | INFO     | __main__:main:69 - Data splitting completed.
 2027-01-01 06:35:28.328 +00:00 | INFO     | __main__:main:72 - Saving features to CSV files...
 2027-01-01 06:35:28.787 +00:00 | INFO     | __main__:main:76 - Features saved successfully.
+2027-01-02 05:51:40.546 +00:00 | INFO     | __main__:main:29 - Starting feature pipeline...
+2027-01-02 05:51:40.549 +00:00 | INFO     | __main__:main:33 - Data downloading from API...
+2027-01-02 05:51:40.872 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-01-01 - 2016-03-01
+2027-01-02 05:51:45.993 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-03-02 - 2016-05-01
+2027-01-02 05:51:51.110 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-05-02 - 2016-07-01
+2027-01-02 05:51:56.224 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-07-02 - 2016-08-31
+2027-01-02 05:52:01.343 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-09-01 - 2016-10-31
+2027-01-02 05:52:07.091 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2016-11-01 - 2016-12-31
+2027-01-02 05:52:12.216 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-01-01 - 2017-03-02
+2027-01-02 05:52:17.334 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-03-03 - 2017-05-02
+2027-01-02 05:52:22.454 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-05-03 - 2017-07-02
+2027-01-02 05:52:27.571 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-07-03 - 2017-09-01
+2027-01-02 05:52:32.685 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-09-02 - 2017-11-01
+2027-01-02 05:52:37.802 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2017-11-02 - 2018-01-01
+2027-01-02 05:52:42.916 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-01-02 - 2018-03-03
+2027-01-02 05:52:48.030 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-03-04 - 2018-05-03
+2027-01-02 05:52:53.149 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-05-04 - 2018-07-03
+2027-01-02 05:52:58.270 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-07-04 - 2018-09-02
+2027-01-02 05:53:03.384 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-09-03 - 2018-11-02
+2027-01-02 05:53:08.497 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2018-11-03 - 2019-01-02
+2027-01-02 05:53:13.614 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-01-03 - 2019-03-04
+2027-01-02 05:53:18.734 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-03-05 - 2019-05-04
+2027-01-02 05:53:23.852 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-05-05 - 2019-07-04
+2027-01-02 05:53:28.968 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-07-05 - 2019-09-03
+2027-01-02 05:53:34.088 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-09-04 - 2019-11-03
+2027-01-02 05:53:39.202 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2019-11-04 - 2020-01-03
+2027-01-02 05:53:44.317 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-01-04 - 2020-03-04
+2027-01-02 05:53:49.438 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-03-05 - 2020-05-04
+2027-01-02 05:53:54.555 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-05-05 - 2020-07-04
+2027-01-02 05:53:59.768 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-07-05 - 2020-09-03
+2027-01-02 05:54:04.882 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-09-04 - 2020-11-03
+2027-01-02 05:54:10.517 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2020-11-04 - 2021-01-03
+2027-01-02 05:54:16.072 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-01-04 - 2021-03-05
+2027-01-02 05:54:21.650 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-03-06 - 2021-05-05
+2027-01-02 05:54:27.221 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-05-06 - 2021-07-05
+2027-01-02 05:54:32.770 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-07-06 - 2021-09-04
+2027-01-02 05:54:38.370 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-09-05 - 2021-11-04
+2027-01-02 05:54:43.957 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2021-11-05 - 2022-01-04
+2027-01-02 05:54:49.533 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-01-05 - 2022-03-06
+2027-01-02 05:54:55.118 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-03-07 - 2022-05-06
+2027-01-02 05:55:00.710 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-05-07 - 2022-07-06
+2027-01-02 05:55:06.318 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-07-07 - 2022-09-05
+2027-01-02 05:55:11.956 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-09-06 - 2022-11-05
+2027-01-02 05:55:17.523 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2022-11-06 - 2023-01-05
+2027-01-02 05:55:23.117 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-01-06 - 2023-03-07
+2027-01-02 05:55:28.836 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-03-08 - 2023-05-07
+2027-01-02 05:55:34.435 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-05-08 - 2023-07-07
+2027-01-02 05:55:40.062 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-07-08 - 2023-09-06
+2027-01-02 05:55:45.669 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-09-07 - 2023-11-06
+2027-01-02 05:55:51.284 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2023-11-07 - 2024-01-06
+2027-01-02 05:55:56.965 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-01-07 - 2024-03-07
+2027-01-02 05:56:02.577 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-03-08 - 2024-05-07
+2027-01-02 05:56:08.202 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-05-08 - 2024-07-07
+2027-01-02 05:56:13.832 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-07-08 - 2024-09-06
+2027-01-02 05:56:19.431 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-09-07 - 2024-11-06
+2027-01-02 05:56:25.040 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2024-11-07 - 2025-01-06
+2027-01-02 05:56:30.719 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-01-07 - 2025-03-08
+2027-01-02 05:56:36.401 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-03-09 - 2025-05-08
+2027-01-02 05:56:42.120 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-05-09 - 2025-07-08
+2027-01-02 05:56:47.936 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-07-09 - 2025-09-07
+2027-01-02 05:56:53.451 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-09-08 - 2025-11-07
+2027-01-02 05:56:59.246 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2025-11-08 - 2026-01-07
+2027-01-02 05:57:04.897 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-01-08 - 2026-03-09
+2027-01-02 05:57:10.540 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-03-10 - 2026-05-09
+2027-01-02 05:57:16.155 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-05-10 - 2026-07-09
+2027-01-02 05:57:21.821 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-07-10 - 2026-09-08
+2027-01-02 05:57:27.523 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-09-09 - 2026-11-08
+2027-01-02 05:57:33.369 +00:00 | INFO     | src.data_fetcher:fetch_data:90 - ✅ Data pulled for 2026-11-09 - 2027-01-02
+2027-01-02 05:57:38.730 +00:00 | INFO     | src.data_fetcher:fetch_data:111 - ✔ AQI Data saved to `aqi_data_2016-2027.csv`
+2027-01-02 05:57:38.740 +00:00 | INFO     | __main__:main:35 - Data download completed...
+2027-01-02 05:57:38.740 +00:00 | INFO     | __main__:main:37 - Data Loading & Cleaning...
+2027-01-02 05:57:38.837 +00:00 | INFO     | src.data_cleaner:clean_data:84 - 
+Data Quality Report:  
+Total rows: 43376
+Total columns: 10
+2027-01-02 05:57:38.838 +00:00 | INFO     | src.data_cleaner:clean_data:85 - 
+Missing values after cleaning:  
+timestamp    0
+aqi          0
+no           0
+pm2_5        0
+pm10         0
+co           0
+no2          0
+so2          0
+o3           0
+nh3          0
+dtype: int64
+2027-01-02 05:57:38.839 +00:00 | INFO     | src.data_cleaner:clean_data:86 - 
+Data types: 
+timestamp    datetime64[ns]
+aqi                 float64
+no                  float64
+pm2_5               float64
+pm10                float64
+co                  float64
+no2                 float64
+so2                 float64
+o3                  float64
+nh3                 float64
+dtype: object
+2027-01-02 05:57:38.839 +00:00 | INFO     | __main__:main:41 - Data Loading & Cleaning Completed.
+2027-01-02 05:57:38.839 +00:00 | INFO     | __main__:main:43 - Feature Engineering...
+2027-01-02 05:57:38.947 +00:00 | INFO     | __main__:main:46 - Feature Engineering Completed.
+2027-01-02 05:57:38.947 +00:00 | INFO     | __main__:main:48 - Feature Selection...
+2027-01-02 05:57:38.947 +00:00 | INFO     | __main__:main:50 - Performing correlation analysis...
+2027-01-02 05:57:38.985 +00:00 | INFO     | __main__:main:53 - 
+Dropped highly correlated features: 
+['pm2_5', 'pm10', 'nh3', 'aqi_above_3_count_24h']
+2027-01-02 05:57:38.985 +00:00 | INFO     | __main__:main:54 - Correlation analysis completed.
+2027-01-02 05:57:38.985 +00:00 | INFO     | __main__:main:58 - Feature importance analysis...
+2027-01-02 05:57:43.410 +00:00 | INFO     | __main__:main:61 - Top feature importances: 
+co                      0.187359
+aqi_rolling_mean_24h    0.161188
+so2                     0.124951
+no2                     0.113721
+aqi_rolling_max_24h     0.080574
+pm2_5_pm10_ratio        0.074666
+o3                      0.074041
+aqi_trend               0.041177
+hour                    0.033847
+season                  0.029417
+month                   0.025421
+no                      0.021121
+day                     0.019820
+weekday                 0.012696
+dtype: float64
+2027-01-02 05:57:43.410 +00:00 | INFO     | __main__:main:62 - Feature importance analysis completed.
+2027-01-02 05:57:43.411 +00:00 | INFO     | __main__:main:65 - Splitting data into train, validation, and test sets...
+2027-01-02 05:57:43.416 +00:00 | INFO     | __main__:main:68 - 
+Train shape: 
+(30363, 20)
+ Val shape: (6506, 20)
+ Test shape: (6507, 20)
+2027-01-02 05:57:43.417 +00:00 | INFO     | __main__:main:69 - Data splitting completed.
+2027-01-02 05:57:43.417 +00:00 | INFO     | __main__:main:72 - Saving features to CSV files...
+2027-01-02 05:57:43.847 +00:00 | INFO     | __main__:main:76 - Features saved successfully.
